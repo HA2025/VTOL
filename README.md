@@ -9,9 +9,7 @@
 This is a VTOL being developed by my friend, **Hrishaan A**, and I, **Dhruv**. We are developing a bicopter from scratch for medicine delivery in rural areas, with our initial goal for this **V1** to reach a range of about **15 km**.
 
 ### Why we decided to design this
-
-- Our grandparents reside in India, and in some Indian cities some parts of the roads can be quite unsafe due to a lack of street crossings. Currently, my grandparents have to cross a 2-way, 4-lane road with no traffic lights to buy medicines from a pharmacy. We don't want them to go through this anymore.
-- But, even though options like taxi medicine delivery do exist for them, it doesn't exist for people in rural areas. Personally, my dad had to drive 25 min one way just to get essential medicines when we lived in the outskirts of a suburban area. That is even worse for people in rural areas, and we thought the air was the only option left.
+-Even though services like taxi medicine delivery do exist for older people who need medicines in urban areas, it doesn't exist for people in rural areas. Personally, my dad had to drive 25 min one way just to get essential medicines when we lived in the outskirts of a suburban area. That is even worse for people in rural areas, and we thought the air was the only option left.
 
 ### Introducing our VTOL
 
