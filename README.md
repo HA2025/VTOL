@@ -66,7 +66,7 @@ This program is basically a program that connects the Raspberry Pi 5 to the flig
 - ** roll degrees, pitch degrees, yaw degrees**: This is a float data type that takes in the orientation angles in degrees, converted from radians.
 - ** armed**: this is a Boolean variable that returns whether the aircraft is armed or not.
 - **mode**: contains the flight behavior such as AUTO, QHOVER, etc. 
-### What it Does Overall**:  
+### What it Does Overall:  
 This programme connects to the FC and waits up to 10 seconds to obtain a "heartbeat" signal that tells the companion computer of the status of the FC, which - if this check is passed - broadcasts sensor data four times per second. The Pi then takes this in and converts into readable units, while checking if the motors are armed. It then subsequently releases the payload once it is confirmed that the drop area is safe ( based on results from the WIP obstcle_detection.py). It then runs a test loop in the terminal that broadcasts all the live data until it is stopped.
 
 
