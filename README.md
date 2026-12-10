@@ -47,8 +47,9 @@ It carries around a **500 g – 1 kg payload**, controlled by a servo-powered ba
 | 4 mm bullet connector pairs | [Amazon.ca](https://www.amazon.ca/dp/B096DWRP14) | 1 | $15.00 | $15.00 |
 | 12 AWG wire, 2 m | [Amazon.ca](https://www.amazon.ca/dp/B0756TDTDM?th=1) | 1 | $16.00 | $16.00 |
 | Props (Gemfan 1050, 1 CW + 1 CCW) | [RotorVillage](https://rotorvillage.ca/gemfan-1050-3-10-glass-fiber-nylon-prop-1cw-1ccw/) | 1 | $11.99 | $11.99 |
+| Pi camera (Podazz Pi Zero, OV5647 5 MP) | [Amazon.ca](https://www.amazon.ca/dp/B0DG5GKQ7Y) | 1 | $11.00
 | Tilt servos (MG996R) | Already owned | 2 | $0.00 | $0.00 |
-| **Total** | | | | **$571.54** |
+| **Total** | | | | **$581.54** |
 
 > [!NOTE]
 > I will buy components that exceed the max hardware grant possible out of pocket.
