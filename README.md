@@ -6,22 +6,24 @@
 
 ## Description
 
-This is a VTOL being developed by my friend, **Hrishaan A**, and I, **Dhruv**. We are developing a bicopter from scratch for medicine delivery in rural areas, with our initial goal for this **V1** to reach a range of about **15 km**.
+This is a VTOL being developed by my friend, **Hrishaan A**(iStillKidYouNot on Slack), and I, **Dhruv**(Ryo Yamada on Slack). We are developing a bicopter from scratch for medicine delivery in rural areas, with our initial goal for this **V1** to reach a range of about **15 km**. 
+
+> AI Usage Disclosure: 
+> AI was used to generate the render, especially Claude. AI was used to do some of the math and review the design, though most of it was done by hand with engineer assistance and CAD review from a lot of cool people on Slack!!(see here: [Google Doc](https://docs.google.com/document/d/14mrB6WzamTQAp5JIcEkkA4iScY2xUioR7-GW9KWKVtQ/edit?usp=sharing)) Code ideas were also generated with AI help, though Hrishaan wrote most of the code by hand.
 
 ### Why we decided to design this
--Even though services like taxi medicine delivery do exist for older people who need medicines in urban areas, it doesn't exist for people in rural areas. Personally, my dad had to drive 25 min one way just to get essential medicines when we lived in the outskirts of a suburban area. That is even worse for people in rural areas, and we thought the air was the only option left.
+- Even though services like taxi medicine delivery do exist for older people who need medicines in urban areas, it doesn't exist for people in rural areas. Personally, my dad had to drive 25 min one way just to get essential medicines when we lived in the outskirts of a suburban area. That is even worse for people in rural areas, and we thought the air was the only option left.
+- This project is being designed for the Conrad Challenge, an entrepreneurial-innovation competition for high school students. The deadline is Jan 7th.
 
 ### Introducing our VTOL
 
 It carries around a **500 g – 1 kg payload**, controlled by a servo-powered bay, and has a fuselage for electronics and battery storage.
 
-### Final CAD: https://cad.onshape.com/documents/d1bab82416507e40e09a1f66/w/143f86dcc01e88f9e65b58f7/e/c1c2eaad2790bc4db2ba6b87?renderMode=0&uiState=6b1a33a3809600ee1e9daa4b
-
 <p align="center">
   <img width="1439" height="760" alt="VTOL model" src="https://github.com/user-attachments/assets/43fa9629-7f1b-4195-b2d0-1205a2cb05a7" />
- />
 </p>
 
+### Final CAD here: https://cad.onshape.com/documents/d1bab82416507e40e09a1f66/w/143f86dcc01e88f9e65b58f7/e/c1c2eaad2790bc4db2ba6b87?renderMode=0&uiState=6b1a33a3809600ee1e9daa4b
 
 ## Electronics Overview
 
