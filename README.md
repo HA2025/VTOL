@@ -74,6 +74,6 @@ This programme connects to the FC and waits up to 10 seconds to obtain a "heartb
 We are using a YOLOv8 Nano that is exported to a **ONNX** file.
 
 
-### the python programme:
+### The Obstacle Detection Programme:
 - Implemented using OpenCV and Ultralytics.
 - It evaluates the "Goldilocks' Zone" for the landing region for the payload using a variety of hazardous classes such as persons, bicycles, cars, motorcycles, buses, trucks, cats, and dogs that would be dangerous to offload on them. 
