@@ -15,9 +15,13 @@ This is a VTOL being developed by my friend, **Hrishaan A**, and I, **Dhruv**. W
 
 It carries around a **500 g – 1 kg payload**, controlled by a servo-powered bay, and has a fuselage for electronics and battery storage.
 
+### Final CAD: https://cad.onshape.com/documents/d1bab82416507e40e09a1f66/w/143f86dcc01e88f9e65b58f7/e/c1c2eaad2790bc4db2ba6b87?renderMode=0&uiState=6b1a33a3809600ee1e9daa4b
+
 <p align="center">
-  <img width="1439" height="760" alt="VTOL model" src="https://github.com/user-attachments/assets/60412bc3-d6c4-4d4d-a633-93c92b56276b" />
+  <img width="1439" height="760" alt="VTOL model" src="https://github.com/user-attachments/assets/43fa9629-7f1b-4195-b2d0-1205a2cb05a7" />
+ />
 </p>
+
 
 ## Electronics Overview
 
@@ -55,7 +59,7 @@ It carries around a **500 g – 1 kg payload**, controlled by a servo-powered ba
 > I will buy components that exceed the max hardware grant possible out of pocket.
 
 ### VTOL Software
-This VTOL runs on a Raspberry Pi 5, as well as a YOLOv8 computer vision model that detects obstacles ( that is currently a work in progress).
+This VTOL runs on a Raspberry Pi 5, as well as a YOLOv8 computer vision model that detects obstacles ( that is currently something that we plan to refine after the build is complete ).
 
 ## MAVLINK Programme
 
