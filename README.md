@@ -52,3 +52,28 @@ It carries around a **500 g – 1 kg payload**, controlled by a servo-powered ba
 
 > [!NOTE]
 > I will buy components that exceed the max hardware grant possible out of pocket.
+
+### VTOL Software
+This VTOL runs on a Raspberry Pi 5, as well as a YOLOv8 computer vision model that detects obstacles ( that is currently a work in progress).
+
+## MAVLINK Programme
+
+#### mavlink_bridge.py
+This program is basically a program that connects the Raspberry Pi 5 to the flight controller over UART with a 115200 baud. Some of the key parameters within the telemetry include:
+
+- **altitude**: This is a float data type that takes in the relative height above home in meters.
+- **lat and long**: This is a float data type that takes in the GPS latitude and longitude of the aircraft.
+- ** roll degrees, pitch degrees, yaw degrees**: This is a float data type that takes in the orientation angles in degrees, converted from radians.
+- ** armed**: this is a Boolean variable that returns whether the aircraft is armed or not.
+- **mode**: contains the flight behavior such as AUTO, QHOVER, etc. 
+### What it Does Overall**:  
+This programme connects to the FC and waits up to 10 seconds to obtain a "heartbeat" signal that tells the companion computer of the status of the FC, which - if this check is passed - broadcasts sensor data four times per second. The Pi then takes this in and converts into readable units, while checking if the motors are armed. It then subsequently releases the payload once it is confirmed that the drop area is safe ( based on results from the WIP obstcle_detection.py). It then runs a test loop in the terminal that broadcasts all the live data until it is stopped.
+
+
+### AI Model:
+We are using a YOLOv8 Nano that is exported to a **ONNX** file.
+
+
+### the python programme:
+- Implemented using OpenCV and Ultralytics.
+- It evaluates the "Goldilocks' Zone" for the landing region for the payload using a variety of hazardous classes such as persons, bicycles, cars, motorcycles, buses, trucks, cats, and dogs that would be dangerous to offload on them. 
