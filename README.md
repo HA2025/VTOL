@@ -35,6 +35,7 @@ It carries around a **500 g – 1 kg payload**, controlled by a servo-powered ba
 | MG90S servo | Flap door at the bottom to hold and release the payload |
 | MG90S servos | Ailerons, rudder and elevators |
 
+## BOM
 | Item | Supplier / link | Qty | Unit (CAD) | Total (CAD) |
 | --- | --- | --- | --- | --- |
 | Flight controller (TBS Lucid H7 Wing) | [RotorVillage item](https://rotorvillage.ca/tbs-lucid-h7-wing-flight-controller/) | 1 | $105.99 | $105.99 |
