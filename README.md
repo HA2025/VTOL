@@ -35,27 +35,27 @@ It carries around a **500 g – 1 kg payload**, controlled by a servo-powered ba
 | MG90S servo | Flap door at the bottom to hold and release the payload |
 | MG90S servos | Ailerons, rudder and elevators |
 
-## Bill of Materials
-
 | Item | Supplier / link | Qty | Unit (CAD) | Total (CAD) |
-| --- | --- | :---: | ---: | ---: |
-| Flight controller (TBS Lucid H7 Wing) | [RotorVillage](https://rotorvillage.ca/tbs-lucid-h7-wing-flight-controller/) | 1 | $105.99 | $105.99 |
-| Battery (GNB 6S 3500 mAh) | [RotorVillage](https://rotorvillage.ca/gnb-3500mah-6s-hv-70c-xt60/) | 1 | $94.00 | $94.00 |
-| BLDC motors (GEPRC EM3110 900KV) | [RotorVillage](https://rotorvillage.ca/geprc-em3110-900kv-motor/?searchuuid=aa3afda4-ebac-43f4-98d3-61cfd8c2b24a&search_query=GEPRC+EM3110+900KV) | 2 | $37.28 | $74.56 |
-| 65 A ESC | [AliExpress](https://www.aliexpress.com/item/1005009926106084.html) | 2 | $31.00 | $62.00 |
+| --- | --- | --- | --- | --- |
+| Flight controller (TBS Lucid H7 Wing) | [RotorVillage item](https://rotorvillage.ca/tbs-lucid-h7-wing-flight-controller/) | 1 | $105.99 | $105.99 |
+| Battery (GNB 6S 3500 mAh) | [RotorVillage item](https://rotorvillage.ca/gnb-3500mah-6s-hv-70c-xt60/) | 1 | $94.00 | $94.00 |
+| BLDC motors (GEPRC EM3110 900KV) | [RotorVillage item](https://rotorvillage.ca/geprc-em3110-900kv-motor/) | 2 | $37.28 | $74.56 |
+| 65 A ESC | [AliExpress item](https://www.aliexpress.com/item/1005009926106084.html) | 2 | $31.00 | $62.00 |
 | 3 mm OD CF tube | [Great Hobbies](https://www.greathobbies.com/productinfo/?prod_id=TGHCT-05) | 1 | $7.00 | $7.00 |
 | 6 mm OD CF tube | [Great Hobbies](https://www.greathobbies.com/productinfo/?prod_id=TGHCT-15) | 1 | $12.00 | $12.00 |
 | 8 mm OD CF tube | [Great Hobbies](https://www.greathobbies.com/productinfo/?prod_id=TGHCT-26) | 6 | $10.00 | $60.00 |
-| Filament (eSUN LW-PLA) | [Amazon.ca](https://www.amazon.ca/eSUN-Filament-Lightweight-Adhesion-Printers/dp/B0B9637CGH) | 1 | $49.00 | $49.00 |
-| Control servos (MG90S), set of 10 | [Amazon.ca](https://www.amazon.ca/gp/product/B0CBZPD1SN) | 2 | $19.00 | $38.00 |
-| GPS / compass module | [RotorVillage](https://rotorvillage.ca/mad-starnav-m10-k18-gps-compass/) | 1 | $17.00 | $17.00 |
-| XT60 connectors (3 pairs) | [Amazon.ca](https://www.amazon.ca/dp/B07QH249CR) | 1 | $9.00 | $9.00 |
-| 4 mm bullet connector pairs | [Amazon.ca](https://www.amazon.ca/dp/B096DWRP14) | 1 | $15.00 | $15.00 |
-| 12 AWG wire, 2 m | [Amazon.ca](https://www.amazon.ca/dp/B0756TDTDM?th=1) | 1 | $16.00 | $16.00 |
-| Props (Gemfan 1050, 1 CW + 1 CCW) | [RotorVillage](https://rotorvillage.ca/gemfan-1050-3-10-glass-fiber-nylon-prop-1cw-1ccw/) | 1 | $11.99 | $11.99 |
-| Pi camera (Podazz Pi Zero, OV5647 5 MP) | [Amazon.ca](https://www.amazon.ca/dp/B0DG5GKQ7Y) | 1 | $11.00
+| Filament (eSUN LW-PLA) | [Amazon.ca item](https://www.amazon.ca/eSUN-Filament-Lightweight-Adhesion-Printers/dp/B0B9637CGH) | 1 | $49.00 | $49.00 |
+| Control servos (MG90S), set of 10 | [Amazon.ca item](https://www.amazon.ca/gp/product/B0CBZPD1SN) | 2 | $19.00 | $38.00 |
+| GPS / compass module | [RotorVillage item](https://rotorvillage.ca/mad-starnav-m10-k18-gps-compass/) | 1 | $17.00 | $17.00 |
+| Pi camera (Podazz Pi Zero, OV5647 5 MP) | [Amazon.ca item](https://www.amazon.ca/dp/B0DG5GKQ7Y) | 1 | $11.00 | $11.00 |
+| Adjustable turnbuckles (MECCANIXITY) | [Amazon.ca item](https://www.amazon.ca/dp/B0GCJQWNN2?th=1) | 2 | $10.00 | $20.00 |
+| Adjustable turnbuckles (MECCANIXITY), second size | [Amazon.ca item](https://www.amazon.ca/dp/B0GCJ89B36?th=1) | 1 | $12.00 | $12.00 |
+| XT60 connectors (3 pairs) | [Amazon.ca item](https://www.amazon.ca/dp/B07QH249CR) | 1 | $9.00 | $9.00 |
+| 4 mm bullet connector pairs | [Amazon.ca item](https://www.amazon.ca/dp/B096DWRP14) | 1 | $15.00 | $15.00 |
+| 12 AWG wire, 2 m | [Amazon.ca item](https://www.amazon.ca/dp/B0756TDTDM?th=1) | 1 | $16.00 | $16.00 |
+| Props (Gemfan 1050, 1 CW + 1 CCW) | [RotorVillage item](https://rotorvillage.ca/gemfan-1050-3-10-glass-fiber-nylon-prop-1cw-1ccw/) | 1 | $11.99 | $11.99 |
 | Tilt servos (MG996R) | Already owned | 2 | $0.00 | $0.00 |
-| **Total** | | | | **$581.54** |
+| **Total** |  |  |  | **$614.54** |
 
 > [!NOTE]
 > I will buy components that exceed the max hardware grant possible out of pocket.
