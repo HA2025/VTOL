@@ -1,0 +1,79 @@
+<p align="center">
+  <picture>
+    <img src="https://github.com/user-attachments/assets/bee8cf67-faa0-44f5-ad92-8c41b75d522b" alt="Freehand. Give the model a freehand!" width="240">
+  </picture>
+</p>
+
+## Description
+
+This is a VTOL being developed by my friend, **Hrishaan A**, and I, **Dhruv**. We are developing a bicopter from scratch for medicine delivery in rural areas, with our initial goal for this **V1** to reach a range of about **15 km**.
+
+### Why we decided to design this
+-Even though services like taxi medicine delivery do exist for older people who need medicines in urban areas, it doesn't exist for people in rural areas. Personally, my dad had to drive 25 min one way just to get essential medicines when we lived in the outskirts of a suburban area. That is even worse for people in rural areas, and we thought the air was the only option left.
+
+### Introducing our VTOL
+
+It carries around a **500 g – 1 kg payload**, controlled by a servo-powered bay, and has a fuselage for electronics and battery storage.
+
+<p align="center">
+  <img width="1439" height="760" alt="VTOL model" src="https://github.com/user-attachments/assets/60412bc3-d6c4-4d4d-a633-93c92b56276b" />
+</p>
+
+## Electronics Overview
+
+| Component | Role |
+| --- | --- |
+| Flight controller | VTOL control |
+| 2 × 3110 BLDC motors | Bicopter propulsion |
+| MG996R servos | Tilt mechanism for VTOL transition |
+| MG90S servo | Flap door at the bottom to hold and release the payload |
+| MG90S servos | Ailerons, rudder and elevators |
+
+## Bill of Materials
+
+| Item | Supplier / link | Qty | Unit (CAD) | Total (CAD) |
+| --- | --- | :---: | ---: | ---: |
+| Flight controller (TBS Lucid H7 Wing) | [RotorVillage](https://rotorvillage.ca/tbs-lucid-h7-wing-flight-controller/) | 1 | $105.99 | $105.99 |
+| Battery (GNB 6S 3500 mAh) | [RotorVillage](https://rotorvillage.ca/gnb-3500mah-6s-hv-70c-xt60/) | 1 | $94.00 | $94.00 |
+| BLDC motors (GEPRC EM3110 900KV) | [RotorVillage](https://rotorvillage.ca/geprc-em3110-900kv-motor/?searchuuid=aa3afda4-ebac-43f4-98d3-61cfd8c2b24a&search_query=GEPRC+EM3110+900KV) | 2 | $37.28 | $74.56 |
+| 65 A ESC | [AliExpress](https://www.aliexpress.com/item/1005009926106084.html) | 2 | $31.00 | $62.00 |
+| 3 mm OD CF tube | [Great Hobbies](https://www.greathobbies.com/productinfo/?prod_id=TGHCT-05) | 1 | $7.00 | $7.00 |
+| 6 mm OD CF tube | [Great Hobbies](https://www.greathobbies.com/productinfo/?prod_id=TGHCT-15) | 1 | $12.00 | $12.00 |
+| 8 mm OD CF tube | [Great Hobbies](https://www.greathobbies.com/productinfo/?prod_id=TGHCT-26) | 6 | $10.00 | $60.00 |
+| Filament (eSUN LW-PLA) | [Amazon.ca](https://www.amazon.ca/eSUN-Filament-Lightweight-Adhesion-Printers/dp/B0B9637CGH) | 1 | $49.00 | $49.00 |
+| Control servos (MG90S), set of 10 | [Amazon.ca](https://www.amazon.ca/gp/product/B0CBZPD1SN) | 2 | $19.00 | $38.00 |
+| GPS / compass module | [RotorVillage](https://rotorvillage.ca/mad-starnav-m10-k18-gps-compass/) | 1 | $17.00 | $17.00 |
+| XT60 connectors (3 pairs) | [Amazon.ca](https://www.amazon.ca/dp/B07QH249CR) | 1 | $9.00 | $9.00 |
+| 4 mm bullet connector pairs | [Amazon.ca](https://www.amazon.ca/dp/B096DWRP14) | 1 | $15.00 | $15.00 |
+| 12 AWG wire, 2 m | [Amazon.ca](https://www.amazon.ca/dp/B0756TDTDM?th=1) | 1 | $16.00 | $16.00 |
+| Props (Gemfan 1050, 1 CW + 1 CCW) | [RotorVillage](https://rotorvillage.ca/gemfan-1050-3-10-glass-fiber-nylon-prop-1cw-1ccw/) | 1 | $11.99 | $11.99 |
+| Tilt servos (MG996R) | Already owned | 2 | $0.00 | $0.00 |
+| **Total** | | | | **$571.54** |
+
+> [!NOTE]
+> I will buy components that exceed the max hardware grant possible out of pocket.
+
+### VTOL Software
+This VTOL runs on a Raspberry Pi 5, as well as a YOLOv8 computer vision model that detects obstacles ( that is currently a work in progress).
+
+## MAVLINK Programme
+
+#### mavlink_bridge.py
+This program is basically a program that connects the Raspberry Pi 5 to the flight controller over UART with a 115200 baud. Some of the key parameters within the telemetry include:
+
+- **altitude**: This is a float data type that takes in the relative height above home in meters.
+- **lat and long**: This is a float data type that takes in the GPS latitude and longitude of the aircraft.
+- ** roll degrees, pitch degrees, yaw degrees**: This is a float data type that takes in the orientation angles in degrees, converted from radians.
+- ** armed**: this is a Boolean variable that returns whether the aircraft is armed or not.
+- **mode**: contains the flight behavior such as AUTO, QHOVER, etc. 
+### What it Does Overall:  
+This programme connects to the FC and waits up to 10 seconds to obtain a "heartbeat" signal that tells the companion computer of the status of the FC, which - if this check is passed - broadcasts sensor data four times per second. The Pi then takes this in and converts into readable units, while checking if the motors are armed. It then subsequently releases the payload once it is confirmed that the drop area is safe ( based on results from the WIP obstcle_detection.py). It then runs a test loop in the terminal that broadcasts all the live data until it is stopped.
+
+
+### AI Model:
+We are using a YOLOv8 Nano that is exported to a **ONNX** file.
+
+
+### The Obstacle Detection Programme:
+- Implemented using OpenCV and Ultralytics.
+- It evaluates the "Goldilocks' Zone" for the landing region for the payload using a variety of hazardous classes such as persons, bicycles, cars, motorcycles, buses, trucks, cats, and dogs that would be dangerous to offload on them. 
