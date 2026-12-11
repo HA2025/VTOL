@@ -28,7 +28,8 @@
 
 ## Description
 
-This is a VTOL being developed by my friend, **Hrishaan A** (iStillKidYouNot on Slack), and I, **Dhruv** (Ryo Yamada on Slack). We are developing a bicopter from scratch for medicine delivery in rural areas, with our initial goal for this **V1** to reach a range of about **15 km**.
+This is a VTOL being developed by my friend, **Hrishaan A** (iStillKidYouNot on Slack), and I, **Dhruv** (Ryo Yamada on Slack). We are developing a bicopter from scratch for medicine delivery in rural areas, with our initial goal for this **V1** to reach a range of about **15 km**. 
+Hrishaan and I will ship seperately, with Hrishaan shipping his code time and I shipping the time I spent on design.
 
 > [!NOTE]
 > **AI usage disclosure**
@@ -54,8 +55,6 @@ It carries around a **500 g – 1 kg payload**, controlled by a servo-powered ba
   <a href="https://cad.onshape.com/documents/d1bab82416507e40e09a1f66/w/143f86dcc01e88f9e65b58f7/e/c1c2eaad2790bc4db2ba6b87?renderMode=0&uiState=6b1a33a3809600ee1e9daa4b"><b>Open the final CAD in Onshape ↗</b></a>
 </p>
 
-> [!NOTE]
-> All the CAD files for every single component along with exploded views are in the assets
 ---
 
 ## Electronics Overview
