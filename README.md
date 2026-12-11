@@ -33,7 +33,7 @@ This is a VTOL being developed by my friend, **Hrishaan A** (iStillKidYouNot on 
 > [!NOTE]
 > **AI usage disclosure**
 >
-> AI was used to generate the render, especially Claude. AI was used to do some of the math and review the design, though most of it was done by hand with engineer assistance and CAD review from a lot of cool people on Slack!! (see here: [Google Doc](https://docs.google.com/document/d/14mrB6WzamTQAp5JIcEkkA4iScY2xUioR7-GW9KWKVtQ/edit?usp=sharing)) Code ideas were also generated with AI help, though Hrishaan wrote most of the code by hand.
+> AI was used to generate the render, especially Claude. AI was used to do some of the math and review the design, though most of it was done by hand with engineer assistance and CAD review from a lot of cool people on Slack!! (see here: [Google Doc](https://docs.google.com/document/d/14mrB6WzamTQAp5JIcEkkA4iScY2xUioR7-GW9KWKVtQ/edit?usp=sharing)) Code ideas were also generated with AI help, though Hrishaan wrote most of the code by hand. I also used Claude to make me the logo for this readme/our company.
 
 ### Why we decided to design this
 
