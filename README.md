@@ -48,6 +48,8 @@ It carries around a **500 g – 1 kg payload**, controlled by a servo-powered ba
   <img width="1439" height="760" alt="Render of the PillDash bicopter VTOL" src="https://github.com/user-attachments/assets/43fa9629-7f1b-4195-b2d0-1205a2cb05a7" />
 </p>
 
+<img width="2255" height="1335" alt="image" src="https://github.com/user-attachments/assets/968d2d58-f55a-40a0-a622-1001dda60c4c" />
+
 <p align="center">
   <a href="https://cad.onshape.com/documents/d1bab82416507e40e09a1f66/w/143f86dcc01e88f9e65b58f7/e/c1c2eaad2790bc4db2ba6b87?renderMode=0&uiState=6b1a33a3809600ee1e9daa4b"><b>Open the final CAD in Onshape ↗</b></a>
 </p>
