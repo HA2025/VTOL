@@ -57,7 +57,6 @@ It carries around a **500 g – 1 kg payload**, controlled by a servo-powered ba
 
 
 ## Aero Analysis
----
 Using XFLR5, I simulated the aerodynamics of the VTOL, including the state of it with the payload, and the state afterward the payload is dropped. The static margin is about 7% with no payload, and 16% with a payload, both of which are controllable and safe to fly, even though the latter is a bit nose-heavy. A ballast had to be added to achieve this.
 Here are some cool screenshots!!
 
