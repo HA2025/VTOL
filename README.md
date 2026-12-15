@@ -106,7 +106,9 @@ XFLR5 file is attached to repo if u would like to take a look.
 | Props (Gemfan 1050, 1 CW + 1 CCW) | [RotorVillage item](https://rotorvillage.ca/gemfan-1050-3-10-glass-fiber-nylon-prop-1cw-1ccw/) | 1 | $11.99 | $11.99 |
 | Tilt servos (MG996R) | Already owned | 2 | $0.00 | $0.00 |
 | MG90S | Some Already owned | 3 | $0.00 | $0.00
-| **Total** |  |  |  | **$552.53** |
+| **Canadian Dollars Total** |  |  |  | **$552.53** |
+| **US Dollars Total**| | | | **$398** |
+
 
 > [!NOTE]
 > I will buy components that exceed the max hardware grant possible out of pocket.
