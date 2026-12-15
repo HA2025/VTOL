@@ -43,7 +43,7 @@ Hrishaan and I will ship seperately, with Hrishaan shipping his code time and I 
 
 ### Introducing our VTOL
 
-It carries around a **500 g – 1 kg payload**, controlled by a servo-powered bay, and has a fuselage for electronics and battery storage. It is a bicopter, as I said before, fully designed from scratch made for 3D printing. 
+It carries around a **500 g – 1 kg payload**, controlled by a servo-powered bay, and has a fuselage for electronics and battery storage. It is a bicopter, as I said before, fully designed from scratch made for 3D printing. It will also have a 250g ballast at the front of the fuselage to ensure balance and a safe, flyable state with a good CG.
 
 <p align="center">
   <img width="1439" height="760" alt="Render of the PillDash bicopter VTOL" src="https://github.com/user-attachments/assets/43fa9629-7f1b-4195-b2d0-1205a2cb05a7" />
@@ -55,8 +55,23 @@ It carries around a **500 g – 1 kg payload**, controlled by a servo-powered ba
   <a href="https://cad.onshape.com/documents/d1bab82416507e40e09a1f66/w/143f86dcc01e88f9e65b58f7/e/c1c2eaad2790bc4db2ba6b87?renderMode=0&uiState=6b1a33a3809600ee1e9daa4b"><b>Open the final CAD in Onshape ↗</b></a>
 </p>
 
----
 
+## Aero Analysis
+---
+Using XFLR5, I simulated the aerodynamics of the VTOL, including the state of it with the payload, and the state afterward the payload is dropped. The static margin is about 7% with no payload, and 16% with a payload, both of which are controllable and safe to fly, even though the latter is a bit nose-heavy. A ballast had to be added to achieve this.
+Here are some cool screenshots!!
+
+### Without Payload
+<img width="1552" height="1066" alt="Screenshot 2026-12-15 at 4 58 41 PM" src="https://github.com/user-attachments/assets/d73bf443-9a86-4cbc-8caf-30b4140d6d86" />
+
+### With Payload
+<img width="1552" height="1066" alt="Screenshot 2026-12-15 at 4 57 54 PM" src="https://github.com/user-attachments/assets/841e0b57-ae43-4d48-b958-4392cb4e1f49" />
+
+### Mass Overview
+<img width="1552" height="1066" alt="Screenshot 2026-12-15 at 5 28 01 PM" src="https://github.com/user-attachments/assets/2d321279-daef-4dbf-9ad9-bcaf4c11d938" />
+XFLR5 file is attached to repo if u would like to take a look.
+
+---
 ## Electronics Overview
 
 | Component | Role |
