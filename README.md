@@ -1,11 +1,4 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/pilldash_logo_dark.svg">
-    <img src="assets/pilldash_logo.svg" alt="PillDash: medicine delivery by air" width="520">
-  </picture>
-</p>
-
-<p align="center">
   <b>A home-built bicopter tilt-rotor VTOL for medicine delivery in rural areas.</b>
 </p>
 
