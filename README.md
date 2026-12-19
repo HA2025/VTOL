@@ -27,7 +27,7 @@ Hrishaan and I will ship seperately, with Hrishaan shipping his code time and I 
 > [!NOTE]
 > **AI usage disclosure**
 >
-> AI was used to generate the render, especially Claude. AI was used to do some of the math and review the design, though most of it was done by hand with engineer assistance and CAD review from a lot of cool people on Slack!! (see here: [Google Doc](https://docs.google.com/document/d/14mrB6WzamTQAp5JIcEkkA4iScY2xUioR7-GW9KWKVtQ/edit?usp=sharing)) Code ideas were also generated with AI help. I also used Claude to make me the logo for this readme/our company.
+> AI was used to generate the render, especially Claude. AI was used to do some of the math and review the design, though most of it was done by hand with engineer assistance and CAD review from a lot of cool people on Slack!! (see here: [Google Doc](https://docs.google.com/document/d/14mrB6WzamTQAp5JIcEkkA4iScY2xUioR7-GW9KWKVtQ/edit?usp=sharing)) Code ideas were also generated with AI help. 
 
 ### Why we decided to design this
 
