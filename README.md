@@ -21,7 +21,7 @@
   <a href="#electronics-overview">Electronics</a> ·
   <a href="#bom">BOM</a> ·
   <a href="#vtol-software">Software</a> ·
-  <a href="https://cad.onshape.com/documents/3c10703b1e2cce431c41b603/w/fb44127d41952b5220c201be/e/acec44d22383f347d769ec9a">Final CAD ↗</a>
+  <a href="https://cad.onshape.com/documents/3c10703b1e2cce431c41b603/w/fb44127d41952b5220c201be/e/60f2cd0909e5b69b6688fbd2">Final CAD ↗</a>
 </p>
 
 ---
@@ -48,7 +48,7 @@ It carries around a **500 g – 1 kg payload**, controlled by a servo-powered ba
 <img width="1395" height="773" alt="Full Render" src="https://github.com/user-attachments/assets/ca9fba79-239d-4c7f-8ef4-a59497d8f2ac" />
 <img width="2314" height="1329" alt="Exploded View" src="https://github.com/user-attachments/assets/1453d584-085d-4b09-91bf-84b29ac2d8c0" />
 <p align="center">
-  <a href="https://cad.onshape.com/documents/3c10703b1e2cce431c41b603/w/fb44127d41952b5220c201be/e/acec44d22383f347d769ec9a"><b>Open the final CAD in Onshape ↗</b></a>
+  <a href="https://cad.onshape.com/documents/3c10703b1e2cce431c41b603/w/fb44127d41952b5220c201be/e/60f2cd0909e5b69b6688fbd2"><b>Open the final CAD in Onshape ↗</b></a>
 </p>
 
 
